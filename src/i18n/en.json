@@ -1,0 +1,116 @@
+{
+  "seo": {
+    "title": "Digital Fortress | Build Unbreakable Privacy & Security",
+    "description": "Master practical privacy, OPSEC, and digital defense strategies with Digital Fortress by Gabriel Clemente (GABO). Buy instantly or purchase anonymously with Monero."
+  },
+  "nav": {
+    "brand": "Digital Fortress",
+    "subtitle": "Privacy Warfare Manual",
+    "switchTo": "Switch language",
+    "langEn": "EN",
+    "langEs": "ES"
+  },
+  "hero": {
+    "badge": "New release",
+    "title": "Digital Fortress",
+    "typed": "How to Build Unbreakable Privacy & Security in the Age of Surveillance",
+    "tagline": "A tactical privacy blueprint for creators, founders, and families who refuse to be tracked, profiled, and manipulated.",
+    "primaryCta": "Buy Digital Now",
+    "secondaryCta": "Buy Anonymously (Monero)",
+    "proof": "Trusted by privacy-focused readers in 30+ countries"
+  },
+  "terminal": {
+    "title": "Inside the Fortress",
+    "subtitle": "A live simulation of the defensive stack you will build.",
+    "lines": [
+      "> Initializing threat model... done",
+      "> Detecting data leaks across apps... 14 vectors found",
+      "> Enabling hardened browser profiles... active",
+      "> Encrypting communication channels... verified",
+      "> Deploying anti-surveillance playbook... locked in"
+    ]
+  },
+  "book": {
+    "title": "What You Get",
+    "description": "This is not theory. It is a practical system to regain sovereignty over your devices, identity, and money.",
+    "points": [
+      "Step-by-step privacy hardening for everyday workflows",
+      "OPSEC frameworks for entrepreneurs and remote teams",
+      "Defensive checklists to reduce attack surface",
+      "Anonymous payment and identity minimization strategies"
+    ]
+  },
+  "purchase": {
+    "title": "Choose Your Access Path",
+    "subtitle": "Same powerful content. Different privacy levels.",
+    "official": {
+      "title": "Official Digital Access",
+      "description": "Fast checkout with immediate delivery and updates.",
+      "cta": "Buy via Official Site"
+    },
+    "anonymous": {
+      "title": "Anonymous Crypto Checkout",
+      "description": "Pay with Monero through a privacy-first marketplace with no KYC flow.",
+      "cta": "Buy via Monero",
+      "copy": "Copy anonymous checkout link",
+      "copied": "Copied"
+    }
+  },
+  "benefits": {
+    "title": "Why Readers Buy This Book",
+    "items": [
+      "Stop passive surveillance from big platforms",
+      "Reduce personal and business metadata leakage",
+      "Build resilient communication and storage routines",
+      "Use practical tools without becoming a full-time technician"
+    ]
+  },
+  "testimonials": {
+    "title": "Reader Signals",
+    "quotes": [
+      {
+        "text": "A tactical guide that turns privacy into a daily operating system.",
+        "author": "Security Consultant"
+      },
+      {
+        "text": "Clear, actionable, and brutally relevant for anyone online in 2026.",
+        "author": "Independent Founder"
+      },
+      {
+        "text": "Finally, a privacy book that focuses on execution over fear.",
+        "author": "Digital Rights Advocate"
+      }
+    ]
+  },
+  "faq": {
+    "title": "FAQ",
+    "items": [
+      {
+        "q": "Who is this book for?",
+        "a": "Anyone who wants stronger personal and operational privacy, from beginners to experienced operators."
+      },
+      {
+        "q": "Do I need technical expertise?",
+        "a": "No. The framework starts simple and scales up with advanced options when you are ready."
+      },
+      {
+        "q": "What is the benefit of Monero checkout?",
+        "a": "It enables a higher-anonymity purchase path for readers who prioritize minimal traceability."
+      },
+      {
+        "q": "How quickly do I get access?",
+        "a": "Official checkout provides immediate digital access. Marketplace availability depends on listing status."
+      }
+    ]
+  },
+  "footer": {
+    "privacyNote": "Privacy is not paranoia. It is digital self-defense.",
+    "madeBy": "Made by GABO",
+    "follow": "Follow @GABRIELxCxR on X",
+    "copyright": "All rights reserved."
+  },
+  "extras": {
+    "scan": "Running security level scan",
+    "easterEgg": "Fortress tip: isolate identities per context to prevent correlation attacks."
+  }
+}

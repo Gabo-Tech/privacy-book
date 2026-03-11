@@ -1,0 +1,116 @@
+{
+  "seo": {
+    "title": "Digital Fortress | Privacidad y Seguridad Inquebrantables",
+    "description": "Domina estrategias practicas de privacidad, OPSEC y defensa digital con Digital Fortress de Gabriel Clemente (GABO). Compra al instante o de forma anonima con Monero."
+  },
+  "nav": {
+    "brand": "Digital Fortress",
+    "subtitle": "Manual de Guerra por la Privacidad",
+    "switchTo": "Cambiar idioma",
+    "langEn": "EN",
+    "langEs": "ES"
+  },
+  "hero": {
+    "badge": "Nuevo lanzamiento",
+    "title": "Digital Fortress",
+    "typed": "Como construir privacidad y seguridad inquebrantables en la era de la vigilancia",
+    "tagline": "Un plano tactico de privacidad para creadores, fundadores y familias que se niegan a ser rastreados, perfilados y manipulados.",
+    "primaryCta": "Comprar digital ahora",
+    "secondaryCta": "Comprar anonimamente (Monero)",
+    "proof": "Lectores enfocados en privacidad en mas de 30 paises"
+  },
+  "terminal": {
+    "title": "Dentro de la Fortaleza",
+    "subtitle": "Una simulacion en vivo del stack defensivo que vas a construir.",
+    "lines": [
+      "> Iniciando modelo de amenazas... listo",
+      "> Detectando fugas de datos entre apps... 14 vectores encontrados",
+      "> Activando perfiles de navegador endurecidos... activo",
+      "> Cifrando canales de comunicacion... verificado",
+      "> Desplegando playbook anti-vigilancia... bloqueado"
+    ]
+  },
+  "book": {
+    "title": "Que obtienes",
+    "description": "No es teoria. Es un sistema practico para recuperar soberania sobre tus dispositivos, identidad y dinero.",
+    "points": [
+      "Endurecimiento de privacidad paso a paso para flujos diarios",
+      "Frameworks OPSEC para emprendedores y equipos remotos",
+      "Checklists defensivos para reducir superficie de ataque",
+      "Estrategias de pago anonimo y minimizacion de identidad"
+    ]
+  },
+  "purchase": {
+    "title": "Elige tu ruta de acceso",
+    "subtitle": "El mismo contenido poderoso. Niveles de privacidad distintos.",
+    "official": {
+      "title": "Acceso digital oficial",
+      "description": "Checkout rapido con entrega inmediata y actualizaciones.",
+      "cta": "Comprar en sitio oficial"
+    },
+    "anonymous": {
+      "title": "Checkout anonimo con cripto",
+      "description": "Paga con Monero mediante un marketplace enfocado en privacidad y sin flujo KYC.",
+      "cta": "Comprar con Monero",
+      "copy": "Copiar enlace de checkout anonimo",
+      "copied": "Copiado"
+    }
+  },
+  "benefits": {
+    "title": "Por que los lectores compran este libro",
+    "items": [
+      "Deten la vigilancia pasiva de grandes plataformas",
+      "Reduce fugas de metadatos personales y de negocio",
+      "Construye rutinas resilientes de comunicacion y almacenamiento",
+      "Usa herramientas practicas sin ser tecnico de tiempo completo"
+    ]
+  },
+  "testimonials": {
+    "title": "Senales de lectores",
+    "quotes": [
+      {
+        "text": "Una guia tactica que convierte la privacidad en un sistema operativo diario.",
+        "author": "Consultor de seguridad"
+      },
+      {
+        "text": "Claro, accionable y brutalmente relevante para cualquiera en linea en 2026.",
+        "author": "Fundador independiente"
+      },
+      {
+        "text": "Por fin, un libro de privacidad enfocado en ejecucion y no en miedo.",
+        "author": "Defensora de derechos digitales"
+      }
+    ]
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "q": "Para quien es este libro?",
+        "a": "Para cualquiera que quiera privacidad personal y operativa mas fuerte, desde principiantes hasta operadores experimentados."
+      },
+      {
+        "q": "Necesito experiencia tecnica?",
+        "a": "No. El marco comienza simple y escala a opciones avanzadas cuando estes listo."
+      },
+      {
+        "q": "Cual es el beneficio de pagar con Monero?",
+        "a": "Permite una via de compra con mayor anonimato para lectores que priorizan trazabilidad minima."
+      },
+      {
+        "q": "Que tan rapido obtengo acceso?",
+        "a": "El checkout oficial entrega acceso digital inmediato. La disponibilidad del marketplace depende del estado del listado."
+      }
+    ]
+  },
+  "footer": {
+    "privacyNote": "Privacidad no es paranoia. Es autodefensa digital.",
+    "madeBy": "Hecho por GABO",
+    "follow": "Seguir a @GABRIELxCxR en X",
+    "copyright": "Todos los derechos reservados."
+  },
+  "extras": {
+    "scan": "Ejecutando escaneo de nivel de seguridad",
+    "easterEgg": "Tip Fortress: separa identidades por contexto para evitar ataques de correlacion."
+  }
+}

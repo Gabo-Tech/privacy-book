@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Digital Fortress icon">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="24" fill="#020617"/>
+  <path d="M60 15 95 32v26c0 25-16 39-35 47C41 97 25 83 25 58V32Z" fill="url(#g)"/>
+  <rect x="47" y="50" width="26" height="21" rx="4" fill="#020617"/>
+  <path d="M52 49v-5a8 8 0 1 1 16 0v5" stroke="#020617" stroke-width="4" fill="none"/>
+</svg>

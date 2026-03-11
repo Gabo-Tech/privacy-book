@@ -1,0 +1,15 @@
+{
+  "name": "Digital Fortress",
+  "short_name": "Fortress",
+  "description": "Digital Fortress landing page for privacy and security book sales",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
